@@ -248,32 +248,6 @@ python game_of_life.py --terminal --width 50 --height 50 --steps 100 --pattern g
 python game_of_life.py --graphical --speed 0.1
 ```
 
-### How Arguments Are Processed
-
-The program uses the Python `argparse` library to handle command-line arguments. Here’s a breakdown of the argument parsing:
-
-```python
-import argparse
-
-parser = argparse.ArgumentParser(description="Conway's Game of Life")
-parser.add_argument("-t", "--terminal", "--tui", action="store_true")
-parser.add_argument("-g", "--graphical", "--gui", action="store_true")
-parser.add_argument("-x", "--width", type=int, help="Width of the grid")
-parser.add_argument("-y", "--height", type=int, help="Height of the grid")
-parser.add_argument("-s", "--speed", type=float, help="Speed of the simulation")
-parser.add_argument("-n", "--steps", type=int, help="Number of steps to run")
-parser.add_argument("-r", "--rotate", type=int, help="Rotation angle of the pattern")
-parser.add_argument("-p", "--pattern", choices=patterns.keys(), nargs="?", help="Pattern to use")
-parsed_args = parser.parse_args(args)
-```
-
-1. **Terminal Mode**: If the `-t` or `--terminal` argument is provided, the program will run in the terminal-based user interface.
-2. **Graphical Mode**: If the `-g` or `--graphical` argument is provided, the program will run in the graphical user interface (GUI) mode.
-3. **Grid Dimensions**: The `-x` and `-y` arguments allow users to specify the width and height of the grid.
-4. **Simulation Speed**: The `-s` argument controls how fast the simulation runs (lower values result in faster simulations).
-5. **Steps**: The `-n` argument defines how many steps the simulation should take.
-6. **Pattern**: The `-p` argument allows users to choose from a predefined list of patterns (e.g., "glider", "blinkers", etc.).
-
 ### Notes
 
 - **Default Behavior**: If no arguments are specified, the program will default to running in graphical mode with the default grid size and settings.

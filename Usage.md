@@ -27,12 +27,12 @@ python src/main.py [options]
 
 - Run in terminal (TUI) mode with a 50x50 grid, 100 steps, and a "glider" pattern:
   ```bash
-  python game_of_life.py --terminal --width 50 --height 50 --steps 100 --pattern glider
+  python src/main.py --terminal --width 50 --height 50 --steps 100 --pattern glider
   ```
 
 - Run in graphical mode with specific speed:
   ```bash
-  python game_of_life.py --graphical --speed 0.1
+  python src/main.py --graphical --speed 0.1
   ```
 
 ### Notes

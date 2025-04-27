@@ -1,119 +1,211 @@
-<!DOCTYPE html>
+# Table of Contents
 
-<html lang="en" data-content_root="./">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+* [config](#config)
+  * [Config](#config.Config)
+    * [\_\_init\_\_](#config.Config.__init__)
+    * [dictionarize](#config.Config.dictionarize)
+* [game](#game)
+  * [Game](#game.Game)
+    * [\_\_init\_\_](#game.Game.__init__)
+    * [apply\_pattern](#game.Game.apply_pattern)
+    * [random\_position](#game.Game.random_position)
+    * [get\_neighbors](#game.Game.get_neighbors)
+    * [apply\_rules](#game.Game.apply_rules)
+    * [print\_tui](#game.Game.print_tui)
+    * [step\_tui](#game.Game.step_tui)
+    * [run\_tui](#game.Game.run_tui)
+    * [setup\_gui](#game.Game.setup_gui)
+    * [draw\_gui](#game.Game.draw_gui)
+    * [step\_gui](#game.Game.step_gui)
+    * [run\_gui](#game.Game.run_gui)
+    * [main](#game.Game.main)
 
-    <title>Game of Life documentation &#8212; Game of Life 1.0.0 documentation</title>
-    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=5ecbeea2" />
-    <link rel="stylesheet" type="text/css" href="_static/basic.css?v=b08954a9" />
-    <link rel="stylesheet" type="text/css" href="_static/alabaster.css?v=27fed22d" />
-    <script src="_static/documentation_options.js?v=8d563738"></script>
-    <script src="_static/doctools.js?v=9bcbadda"></script>
-    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
-    <link rel="index" title="Index" href="genindex.html" />
-    <link rel="search" title="Search" href="search.html" />
-    <link rel="next" title="game_of_life module" href="game_of_life.html" />
-   
-  <link rel="stylesheet" href="_static/custom.css" type="text/css" />
-  
+<a id="config"></a>
 
-  
-  
+# config
 
-  </head><body>
-  
+<a id="config.Config"></a>
 
-    <div class="document">
-      <div class="documentwrapper">
-        <div class="bodywrapper">
-          
+## Config Objects
 
-          <div class="body" role="main">
-            
-  <section id="game-of-life-documentation">
-<h1>Game of Life documentation<a class="headerlink" href="#game-of-life-documentation" title="Link to this heading">¶</a></h1>
-<p>Add your content using <code class="docutils literal notranslate"><span class="pre">reStructuredText</span></code> syntax. See the
-<a class="reference external" href="https://www.sphinx-doc.org/en/master/usage/restructuredtext/index.html">reStructuredText</a>
-documentation for details.</p>
-<div class="toctree-wrapper compound">
-<p class="caption" role="heading"><span class="caption-text">Contents:</span></p>
-<ul>
-<li class="toctree-l1"><a class="reference internal" href="game_of_life.html">game_of_life module</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="game_of_life.html#game_of_life.Config"><code class="docutils literal notranslate"><span class="pre">Config</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="game_of_life.html#game_of_life.Game"><code class="docutils literal notranslate"><span class="pre">Game</span></code></a></li>
-</ul>
-</li>
-</ul>
-</div>
-</section>
+```python
+class Config()
+```
 
+<a id="config.Config.__init__"></a>
 
-          </div>
-          
-        </div>
-      </div>
-      <div class="sphinxsidebar" role="navigation" aria-label="Main">
-        <div class="sphinxsidebarwrapper">
-<h1 class="logo"><a href="#">Game of Life</a></h1>
+#### \_\_init\_\_
 
+```python
+def __init__(test_args=None)
+```
 
+Initializes the Config class with optional command-line arguments.
 
+**Arguments**:
 
+  test_args (list, optional):
+  A list of arguments to be parsed by the library pytest. Default is None.
 
+<a id="config.Config.dictionarize"></a>
 
+#### dictionarize
 
+```python
+def dictionarize()
+```
 
+Converts configuration parameters into a dictionary.
 
-<search id="searchbox" style="display: none" role="search">
-    <div class="searchformwrapper">
-    <form class="search" action="search.html" method="get">
-      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Search"/>
-      <input type="submit" value="Go" />
-    </form>
-    </div>
-</search>
-<script>document.getElementById('searchbox').style.display = "block"</script><h3>Navigation</h3>
-<p class="caption" role="heading"><span class="caption-text">Contents:</span></p>
-<ul>
-<li class="toctree-l1"><a class="reference internal" href="game_of_life.html">game_of_life module</a></li>
-</ul>
+**Returns**:
 
-<div class="relations">
-<h3>Related Topics</h3>
-<ul>
-  <li><a href="#">Documentation overview</a><ul>
-      <li>Next: <a href="game_of_life.html" title="next chapter">game_of_life module</a></li>
-  </ul></li>
-</ul>
-</div>
+- `dict` - Dictionary of config attributes and values.
 
+<a id="game"></a>
 
+# game
 
+<a id="game.Game"></a>
 
+## Game Objects
 
+```python
+class Game()
+```
 
+<a id="game.Game.__init__"></a>
 
+#### \_\_init\_\_
 
-        </div>
-      </div>
-      <div class="clearer"></div>
-    </div>
-    <div class="footer">
-      &#169;2025, Ondřej Ryba.
-      
-      |
-      Powered by <a href="https://www.sphinx-doc.org/">Sphinx 8.2.3</a>
-      &amp; <a href="https://alabaster.readthedocs.io">Alabaster 1.0.0</a>
-      
-      |
-      <a href="_sources/index.rst.txt"
-          rel="nofollow">Page source</a>
-    </div>
+```python
+def __init__(**config)
+```
 
-    
+Initializes the Game class with configuration parameters and sets up the game grid.
 
-    
-  </body>
-</html>
+**Arguments**:
+
+  **config:
+  Keyword arguments unpacked from a configuration dictionary.
+
+<a id="game.Game.apply_pattern"></a>
+
+#### apply\_pattern
+
+```python
+def apply_pattern()
+```
+
+Applies the selected pattern to the grid, accounting for rotation.
+
+<a id="game.Game.random_position"></a>
+
+#### random\_position
+
+```python
+def random_position()
+```
+
+Fills section of the grid with randomly placed live cells.
+
+<a id="game.Game.get_neighbors"></a>
+
+#### get\_neighbors
+
+```python
+def get_neighbors()
+```
+
+Computes and stores count of live neighbors for every cell in the grid.
+
+<a id="game.Game.apply_rules"></a>
+
+#### apply\_rules
+
+```python
+def apply_rules()
+```
+
+Applies simulation rules to all cells and updates the grid accordingly.
+
+<a id="game.Game.print_tui"></a>
+
+#### print\_tui
+
+```python
+def print_tui()
+```
+
+Prints the current grid state in the terminal.
+
+<a id="game.Game.step_tui"></a>
+
+#### step\_tui
+
+```python
+def step_tui()
+```
+
+Performs one step of simulation in the terminal.
+
+<a id="game.Game.run_tui"></a>
+
+#### run\_tui
+
+```python
+def run_tui()
+```
+
+Runs the simulation in the terminal.
+
+<a id="game.Game.setup_gui"></a>
+
+#### setup\_gui
+
+```python
+def setup_gui()
+```
+
+Sets up the graphical user interface using PyGame.
+
+<a id="game.Game.draw_gui"></a>
+
+#### draw\_gui
+
+```python
+def draw_gui()
+```
+
+Draws the current state of the grid to the graphical window.
+
+<a id="game.Game.step_gui"></a>
+
+#### step\_gui
+
+```python
+def step_gui()
+```
+
+Performs one step of simulation in the graphical window.
+
+<a id="game.Game.run_gui"></a>
+
+#### run\_gui
+
+```python
+def run_gui()
+```
+
+Runs the simulation in the graphical window.
+
+<a id="game.Game.main"></a>
+
+#### main
+
+```python
+def main()
+```
+
+Main entry point for the simulation.
+Switches between text and graphical version of the simulation.
+

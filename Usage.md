@@ -14,7 +14,7 @@ python src/main.py [options]
 
 | Argument           | Description |
 |--------------------|-------------|
-| `-t`, `--terminal`, `--tui` | Runs the simulation in the terminal-based user interface (TUI) mode. |
+| `-t`, `--terminal`, `--tui` | Runs the simulation in the terminal user interface (TUI) mode. |
 | `-g`, `--graphical`, `--gui` | Runs the simulation in the graphical user interface (GUI) mode. |
 | `-x`, `--width` | Specifies the width of the grid (integer). |
 | `-y`, `--height` | Specifies the height of the grid (integer). |

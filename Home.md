@@ -19,8 +19,6 @@
     * [step\_gui](#game.Game.step_gui)
     * [run\_gui](#game.Game.run_gui)
     * [main](#game.Game.main)
-* [cli](#cli)
-  * [Command Line Arguments](#cli.arguments)
 
 <a id="config"></a>
 
@@ -210,5 +208,3 @@ def main()
 
 Main entry point for the simulation.
 Switches between text and graphical version of the simulation.
-
-<a id="cli"></a>
